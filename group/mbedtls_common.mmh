@@ -23,7 +23,9 @@ OPTION GCCE -std=c99 -O2
 OPTION ARMCC -O2 -Otime
 #ifdef ARMCC_4_0
 OPTION_REPLACE ARMCC --import_all_vtbl
-OPTION ARMCC --visibility_inlines_hidden
+OPTION ARMCC --visibility_inlines_hidden --gnu --c99
+OPTION_REPLACE ARMCC --cpu 6
+ALWAYS_BUILD_AS_ARM
 #endif
 OPTION_REPLACE ARMCC --export_all_vtbl
 ARMFPU softvfp
