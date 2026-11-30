@@ -1,7 +1,7 @@
 ; this pkg uses hardcoded paths for my setup! use mbedtls.pkg instead
 &EN
 
-#{"MBedTLS library"},(0x20292B6B),1,4,4,TYPE=SA, RU
+#{"MBedTLS library"},(0x20292B6B),1,4,5,TYPE=SA, RU
 
 [0x101F7961], 0, 0, 0, {"S60ProductID"}
 [0x1028315F], 0, 0, 0, {"S60ProductID"}
